@@ -1,0 +1,12 @@
+{
+  "geode": "6.0.0",
+  "gd": {
+    "win": "2.2091",
+    "android": "2.2091"
+  },
+  "id": "chessyom.gddr",
+  "name": "GDDR Auto Deco",
+  "version": "v1.0.0",
+  "developer": "Chess.yom",
+  "description": "Editor icinde tek tusla butun leveli secip deco yapar."
+}
